@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>Plain Shelf: what's new</title>
+<link href="https://codemouzi.github.io/plainshelf/whatsnew.html"/>
+<link rel="self" href="https://codemouzi.github.io/plainshelf/feed.xml"/>
+<id>https://codemouzi.github.io/plainshelf/feed.xml</id>
+<updated>2026-12-12T16:39:53Z</updated>
+<author><name>Plain Shelf</name></author>
+<entry>
+<title>PlainCart 1.0.1</title>
+<link href="https://codemouzi.github.io/plainshelf/apps/eu.plaincart.html"/>
+<id>https://codemouzi.github.io/plainshelf/apps/eu.plaincart.html#1.0.1</id>
+<updated>2026-12-12T16:39:53Z</updated>
+<summary>First version on Plain Shelf: separate lists for each shop, suggestions from earlier lists, pasting a recipe&#x27;s ingredients, prices and totals, nine colour themes, and backups to a file you choose.</summary>
+</entry>
+<entry>
+<title>Slopblob 2.6</title>
+<link href="https://codemouzi.github.io/plainshelf/apps/eu.plainblobs.html"/>
+<id>https://codemouzi.github.io/plainshelf/apps/eu.plainblobs.html#2.6</id>
+<updated>2026-12-12T16:39:53Z</updated>
+<summary>First version on Plain Shelf. New in 2.6: colour themes (Midnight, Ocean, Candy, Paper and more), a new icon, and How to play and Settings as buttons on the menu.</summary>
+</entry>
+<entry>
+<title>PlainWords 1.1.0</title>
+<link href="https://codemouzi.github.io/plainshelf/apps/eu.plainwords.html"/>
+<id>https://codemouzi.github.io/plainshelf/apps/eu.plainwords.html#1.1.0</id>
+<updated>2026-12-10T16:32:23Z</updated>
+<summary>v1.1.0 New! Finnish (Suomi) words mode!</summary>
+</entry>
+<entry>
+<title>Dosetti 0.7</title>
+<link href="https://codemouzi.github.io/plainshelf/apps/eu.plainpills.html"/>
+<id>https://codemouzi.github.io/plainshelf/apps/eu.plainpills.html#0.7</id>
+<updated>2026-12-09T21:43:16Z</updated>
+<summary>First version on Plain Shelf. New in 0.7: an optional app lock (fingerprint, face or PIN), a home-screen widget with no pill names shown, colour-blind and high-contrast looks, and optional achievements.</summary>
+</entry>
+<entry>
+<title>BP Diary 1.3.4</title>
+<link href="https://codemouzi.github.io/plainshelf/apps/eu.plainpressure.html"/>
+<id>https://codemouzi.github.io/plainshelf/apps/eu.plainpressure.html#1.3.4</id>
+<updated>2026-12-08T20:16:45Z</updated>
+<summary>Safer saving: a change shows only once it is stored, and a damaged diary can be restored from a backup more safely. Reminders cope with the autumn clock change, and a reading you are typing survives a screen change. For privacy, screenshots of the app are now blocked.</summary>
+</entry>
+<entry>
+<title>PlainBudget 0.7.1</title>
+<link href="https://codemouzi.github.io/plainshelf/apps/eu.plainbudget.html"/>
+<id>https://codemouzi.github.io/plainshelf/apps/eu.plainbudget.html#0.7.1</id>
+<updated>2026-12-08T19:57:09Z</updated>
+<summary>First version on Plain Shelf. New in 0.7.1: the first start can ask what you have and owe today, so your net worth starts right. It&#x27;s optional. Also fixes to credit card statements at the end of a month, yearly bills you turn off, closing a card, and syncing.</summary>
+</entry>
+<entry>
+<title>PlainWords 1.0.1</title>
+<link href="https://codemouzi.github.io/plainshelf/apps/eu.plainwords.html"/>
+<id>https://codemouzi.github.io/plainshelf/apps/eu.plainwords.html#1.0.1</id>
+<updated>2026-11-27T18:48:59Z</updated>
+<summary>First version on Plain Shelf.</summary>
+</entry>
+<entry>
+<title>Sudoku 1.1.1</title>
+<link href="https://codemouzi.github.io/plainshelf/apps/eu.plainsudoku.html"/>
+<id>https://codemouzi.github.io/plainshelf/apps/eu.plainsudoku.html#1.1.1</id>
+<updated>2026-11-27T18:48:54Z</updated>
+<summary>First version on Plain Shelf. New in 1.1: hints, the Daily puzzle, a mistake check, achievements, colour themes, How to play, sounds and backup.</summary>
+</entry>
+<entry>
+<title>Solitaire 1.4.1</title>
+<link href="https://codemouzi.github.io/plainshelf/apps/eu.plainsolitaire.html"/>
+<id>https://codemouzi.github.io/plainshelf/apps/eu.plainsolitaire.html#1.4.1</id>
+<updated>2026-11-27T18:48:49Z</updated>
+<summary>First version on Plain Shelf. New in 1.4: achievements, export and import of your data, and sideways play.</summary>
+</entry>
+<entry>
+<title>BP Diary 1.3.2</title>
+<link href="https://codemouzi.github.io/plainshelf/apps/eu.plainpressure.html"/>
+<id>https://codemouzi.github.io/plainshelf/apps/eu.plainpressure.html#1.3.2</id>
+<updated>2026-11-27T18:48:44Z</updated>
+<summary>First version on Plain Shelf. New in 1.3: choose how often the reminder comes, from every day to every 3 months. 1.3.1 made backups safer, with a stronger password and checks when a backup is read back.</summary>
+</entry>
+<entry>
+<title>Mines 1.4.1</title>
+<link href="https://codemouzi.github.io/plainshelf/apps/eu.plainmines.html"/>
+<id>https://codemouzi.github.io/plainshelf/apps/eu.plainmines.html#1.4.1</id>
+<updated>2026-11-27T18:48:39Z</updated>
+<summary>First version on Plain Shelf. New in 1.4: sideways play and the Expert level.</summary>
+</entry>
+<entry>
+<title>Look Sharp! 0.3.1</title>
+<link href="https://codemouzi.github.io/plainshelf/apps/eu.plainhunt.html"/>
+<id>https://codemouzi.github.io/plainshelf/apps/eu.plainhunt.html#0.3.1</id>
+<updated>2026-11-27T18:48:34Z</updated>
+<summary>First version on Plain Shelf. New in 0.3: all 226 objects, six colour schemes, the gallery, and Easy, Medium and Hard.</summary>
+</entry>
+<entry>
+<title>Wordstead 2.1.1</title>
+<link href="https://codemouzi.github.io/plainshelf/apps/eu.plainczech.html"/>
+<id>https://codemouzi.github.io/plainshelf/apps/eu.plainczech.html#2.1.1</id>
+<updated>2026-11-27T18:48:29Z</updated>
+<summary>First version on Plain Shelf. New in 2.1: warm night lights, horses, donkeys, and a pony with her foal in the paddock, with more of the art gone over.</summary>
+</entry>
+<entry>
+<title>2048 1.1.1</title>
+<link href="https://codemouzi.github.io/plainshelf/apps/eu.plain2048.html"/>
+<id>https://codemouzi.github.io/plainshelf/apps/eu.plain2048.html#1.1.1</id>
+<updated>2026-11-27T18:48:20Z</updated>
+<summary>First version on Plain Shelf. New in 1.1: board sizes from 3×3 to 6×6, undo, scoreboards, colour themes, How to play, backup and sideways play.</summary>
+</entry>
+<entry>
+<title>Turtle Tide 1.19.1</title>
+<link href="https://codemouzi.github.io/plainshelf/apps/eu.turtletide.html"/>
+<id>https://codemouzi.github.io/plainshelf/apps/eu.turtletide.html#1.19.1</id>
+<updated>2026-11-27T18:48:15Z</updated>
+<summary>First version on Plain Shelf. New in 1.19: endless mode, which keeps you on one map for as long as you last.</summary>
+</entry>
+</feed>
